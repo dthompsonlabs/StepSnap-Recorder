@@ -89,3 +89,7 @@ python -m build
 ```
 
 Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE)

@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 - Unreleased
+## 2.0.0 - 2026-12-28
 
 ### Fixed
 
@@ -25,6 +25,7 @@
 ### Added
 
 - Automated tests on Windows and Linux.
+- MIT license.
 
 ## 1.1.0 - 2026-02-15
 
